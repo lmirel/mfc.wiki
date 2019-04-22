@@ -1,6 +1,5 @@
 o on Rapsbian/DietPI
-- you need libusb-1.0
-apt install libusb-1.0-0-dev
+- you need libusb-1.0: apt install libusb-1.0-0-dev
 
 go into your client dir (e.g. 'clients/pcars') and run: make
 start the client with: sudo ./mfc-cli-pcars2
