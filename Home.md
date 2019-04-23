@@ -5,18 +5,18 @@ this tool uses the native in-game telemetry shared via UDP/TCP from games to con
 the next thing it does, it uses the USB HID data exchanged between the steering wheel and the gaming console to 'guesstimate' how a motion platform SHOULD move as if it had telemetry available. it does its best and most of the times it manages well. keep in mind however that it guesses that and it relies heavily on the FFB and wheel data to do it.
 <br>
 <br>supported wheels so far:
-- Thrustmaster T300RS for PS4
-- Logitech G92 for PS4
-- Fanatec Elite CSL for PS4
+* Thrustmaster T300RS for PS4
+* Logitech G92 for PS4
+* Fanatec Elite CSL for PS4
 <br>
 <br>how this works:<br>
 the MFC SERVER controls the motion platform drivers (so far works with SCN6 but Arduino controller support is in the works).<br>
 the MFC CLIENTS are native programs that receive native telemetry data and sends it to the server.<br>
 the MFC SERVER controls the motion platform drivers (so far works with SCN6 but Arduino controller support is in the works).
 the MFC CLIENTS are programs that receive native telemetry data and sends it to the server. clients developed so far:
-- Assetto Corsa
-- Codemaster's F1 and Dirt Rally
-- Project Cars 2 
+* Assetto Corsa
+* Codemaster's F1 and Dirt Rally
+* Project Cars 2 
 the USB XTRACTOR is used to proxy between the steering wheel and the console to extract USB HID data.
 the MFC XTRACTOR uses the USB HID data to generate game telemetry.
 the two extractors are only needed if the games you play don't provide in-game telemetry via UDP/TCP. the USBXTRACTOR also requires an Arduino/Teensy atmega32u4 with custom firmware. this solution is based on Matlo's https://github.com/matlo/serialusb<br>                                                                                                                                                                                                      
@@ -27,6 +27,4 @@ the end result using the xtractors on a PS4 system looks something like this:<br
 <br>- Wiki
 <br>- add motion support for Arduino-based controllers
 <br>
-<br>Tested on a system using Raspberry PI2/3.
-<br>
-<br>USE AT YOUR OWN RISK and Enjoy!
+<br>Tested on a system using Raspberry PI2/3
