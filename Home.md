@@ -14,17 +14,16 @@ the MFC SERVER controls the motion platform drivers (so far works with SCN6 but 
 the MFC CLIENTS are native programs that receive native telemetry data and sends it to the server.<br>
 the MFC SERVER controls the motion platform drivers (so far works with SCN6 but Arduino controller support is in the works).
 the MFC CLIENTS are programs that receive native telemetry data and sends it to the server. clients developed so far:
+
 * Assetto Corsa
 * Codemaster's F1 and Dirt Rally
-* Project Cars 2 
+* Project Cars 2
+
 the USB XTRACTOR is used to proxy between the steering wheel and the console to extract USB HID data.
 the MFC XTRACTOR uses the USB HID data to generate game telemetry.
 the two extractors are only needed if the games you play don't provide in-game telemetry via UDP/TCP. the USBXTRACTOR also requires an Arduino/Teensy atmega32u4 with custom firmware. this solution is based on Matlo's https://github.com/matlo/serialusb<br>                                                                                                                                                                                                      
 <br>
 the end result using the xtractors on a PS4 system looks something like this:<br>
 [here](https://www.youtube.com/watch?v=uBPW2BS_ysU&t=1s) and [here](https://www.youtube.com/watch?v=jvZpMXiD8k4&t=1s)
-<br><br>TODO
-<br>- Wiki
-<br>- add motion support for Arduino-based controllers
 <br>
 <br>Tested on a system using Raspberry PI2/3
