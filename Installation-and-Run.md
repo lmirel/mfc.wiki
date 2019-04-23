@@ -1,4 +1,4 @@
-o on Rapsbian/DietPI
+# on Rapsbian/DietPI
 - you need libusb-1.0 and libudev: apt install libusb-1.0-0-dev libudev-dev
 
 go into your client dir (e.g. 'clients/pcars') and run: make<br>
