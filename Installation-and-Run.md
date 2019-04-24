@@ -1,4 +1,4 @@
-# on Rapsbian/DietPI
+# on Raspbian/DietPI
 if you're interested in using the prebuilt binaries, check the [release](https://github.com/lmirel/mfc/releases) page<br>
 the binaries depend on libusb-1.0-0 and libudev1<br>
 `apt install libusb-1.0-0 libudev`
