@@ -1,26 +1,35 @@
 # on Rapsbian/DietPI
-- you need libusb-1.0 and libudev: apt install libusb-1.0-0-dev libudev-dev
+if you're interested in using the prebuilt binaries, check the [release](https://github.com/lmirel/mfc/releases) page<br>
+the binaries depend on libusb-1.0-0 and libudev1<br>
+`apt install libusb-1.0-0 libudev`
+
+for building the tools yourself you'll need libusb-1.0 and libudev:<br>
+`apt install libusb-1.0-0-dev libudev-dev`
 
 ## MFC server - controlling the motion platform
-go into mfcserver and run: make<br>
-start the server with: sudo ./mfc-main-svr<br>
+go into mfcserver and run: `make`<br>
+start the server with: `sudo ./mfc-main-svr`<br>
 
-## game telemetry client
-go into your client folder (e.g. 'clients/pcars') and run: make<br>
-start the client with: sudo ./mfc-cli-pcars2<br>
+## MFC game telemetry client
+go into your client folder (e.g. 'clients/pcars') and run: `make`<br>
+start the client with: `sudo ./mfc-cli-pcars2`<br>
 
 # for games with no telemetry
 
 you'll need to use the USB extractor and mfcxtractor tools, you need to build and start those too.<br>
 
-## usbxtractor
+## usb xtractor
 
-build the usbxtractor tool with 'make' in usbxtractor/sw<br>
+build the usbxtractor tool with `make` in usbxtractor/sw<br>
 note that you'll need an atmega32u4 adapter as noted [here](https://github.com/lmirel/mfc/tree/master/usbxtract) so make sure to read that and build your adapter.
 
-## mfcxtractor
+start the USB extractor with: `sudo ./usbxtract`<br>
 
-build the mfcxtractor tool with 'make' in mfcxtractor<br>
+## MFC xtractor
+
+build the mfcxtractor tool with `make` in mfcxtractor<br>
+
+start the MFC extractor with: `sudo ./mfcxtract`<br>
 
 ## run
 
