@@ -17,10 +17,10 @@ start the client with: `sudo ./mfc-cli-pcars2`<br>
 
 you'll need to use the USB extractor and mfcxtractor tools, you need to build and start those too.<br>
 
-## usb xtractor
+## USB xtractor
 
 build the usbxtractor tool with `make` in usbxtractor/sw<br>
-note that you'll need an atmega32u4 adapter as noted [here](https://github.com/lmirel/mfc/tree/master/usbxtract) so make sure to read that and build your adapter.
+note that you'll need an atmega32u4-based adapter as noted [here](https://github.com/lmirel/mfc/tree/master/usbxtract) so make sure to read that and build your adapter.
 
 start the USB extractor with: `sudo ./usbxtract`<br>
 
