@@ -1,4 +1,4 @@
-Welcome to the mfc wiki!
+Welcome to the MFC wiki!
 # motion feedback controller                                                                                                                                                                                                                                                    
 
 this tool uses the native in-game telemetry shared via UDP/TCP from games to control a motion platform.
@@ -19,8 +19,7 @@ the MFC CLIENTS are programs that receive native telemetry data and sends it to 
 
 the USB XTRACTOR is used to proxy between the steering wheel and the console to extract USB HID data.
 the MFC XTRACTOR uses the USB HID data to generate game telemetry.
-the two extractors are only needed if the games you play don't provide in-game telemetry via UDP/TCP. the USBXTRACTOR also requires an Arduino/Teensy atmega32u4 with custom firmware. this solution is based on Matlo's https://github.com/matlo/serialusb<br>                                                                                                                                                                                                      
-<br>
+the two extractors are only needed if the games you play don't provide in-game telemetry via UDP/TCP. the USBXTRACTOR also requires an Arduino/Teensy atmega32u4 with custom firmware. this solution is based on Matlo's https://github.com/matlo/serialusb . you can get an adapter ready-made from [here](https://blog.gimx.fr/product/gimx-adapter/)<br><br>
 the end result using the xtractors on a PS4 system looks something like this:<br>
 [here](https://www.youtube.com/watch?v=uBPW2BS_ysU&t=1s) and [here](https://www.youtube.com/watch?v=jvZpMXiD8k4&t=1s)
 <br>
