@@ -1,6 +1,6 @@
 # on Raspbian/DietPI
 if you're interested in using the prebuilt binaries, check the [release](https://github.com/lmirel/mfc/releases) page.<br>
-the binaries depend on libusb-1.0-0 and libudev1 so `apt install libusb-1.0-0 libudev`
+the binaries depend on libusb-1.0-0 and libudev1 so `apt install libusb-1.0-0 libudev1`
 
 for building the tools yourself you'll need libusb-1.0 and libudev:<br>
 `apt install libusb-1.0-0-dev libudev-dev`
