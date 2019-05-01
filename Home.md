@@ -8,9 +8,12 @@ the next thing it does, it uses the USB HID data exchanged between the steering 
 * Thrustmaster T300RS for PS4
 * Logitech G92 for PS4
 * Fanatec Elite CSL for PS4
-<br>
 <br>how this works:<br>
-the MFC SERVER controls the motion platform drivers (so far works with SCN6 but Arduino controller support is in the works).<br>
+the MFC SERVER controls the motion platform drivers. output devices supported so far:
+* SCN5/6 - 1 to 6 DOFs
+* Arduino - 2 DOFs using commands of type: "XLlpCXRrpC" where 'lp' and 'rp' are left and right positions from 0 to 1023 encoded as 10 bits binary
+* Kangaroo - 2 DOFs using commends of type: "R,Prp Srs\r\nL,Plp Sls\r\n" where 'lp' and 'rp' are left and right positions and 'ls' and 'rs' are movement speeds.
+<br>
 the MFC CLIENTS are programs that receive native telemetry data and sends it to the server. clients developed so far:
 
 * Assetto Corsa
