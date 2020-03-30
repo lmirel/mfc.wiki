@@ -25,8 +25,8 @@ the MFC CLIENTS are programs that receive native telemetry data and send it to t
 the USB XTRACTOR is used to proxy between the steering wheel and the console to extract USB HID data.
 the MFC XTRACTOR uses the USB HID data to generate game telemetry.
 the two extractors are only needed if the games you play don't provide in-game telemetry via UDP/TCP. the USBXTRACTOR also requires an Arduino/Teensy atmega32u4 with custom firmware. this solution is based on Matlo's https://github.com/matlo/serialusb . you can get an adapter ready-made from [here](https://blog.gimx.fr/product/gimx-adapter/)<br>
-the firmware on the arduino is flashed via: avrdude -p atmega32u4 -c avr109 -P /dev/ttyACM0 -D -U flash:w:atmega32u4.hex:i<br>
-go [here](https://gimx.fr/wiki/index.php?title=DIY_USB_adapter/en) for more info<br>
+the firmware on the arduino is flashed via the command<br>`avrdude -p atmega32u4 -c avr109 -P /dev/ttyACM0 -D -U flash:w:atmega32u4.hex:i`<br>
+go [here](https://gimx.fr/wiki/index.php?title=DIY_USB_adapter/en) for more info on building and flashing the adapter<br>
 <br>
 the end result using the xtractors on a PS4 system looks something like this:<br>
 [here](https://www.youtube.com/watch?v=uBPW2BS_ysU&t=1s) and [here](https://www.youtube.com/watch?v=jvZpMXiD8k4&t=1s)
